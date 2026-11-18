@@ -1,22 +1,28 @@
-![MiroFish Hero](static/image/mirofish_hero.png)
+﻿![MiroFish Hero](static/image/mirofish_hero.png)
 
 # MiroFish
 
-> **[Leia em Português](#mirofish-português)**
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
+
+
+> **[Leia em PortuguÃªs](#mirofish-portuguÃªs)**
 
 A swarm intelligence prediction engine. Upload documents describing any scenario, and MiroFish simulates thousands of AI agents reacting on social media to predict how events will unfold.
 
 **Live:** [synth.scty.org](https://synth.scty.org)
 
-> Fork of [666ghj/MiroFish](https://github.com/666ghj/MiroFish) — fully translated to English, local KuzuDB graph storage, Claude/Codex CLI support added.
+> Fork of [666ghj/MiroFish](https://github.com/666ghj/MiroFish) â€” fully translated to English, local KuzuDB graph storage, Claude/Codex CLI support added.
 
 ## What it does
 
-1. **Upload reality seeds** — PDFs, markdown, or text files (news articles, policy drafts, financial reports, anything)
-2. **Describe what to predict** — natural language prompt (e.g., "Predict public reaction to this policy over 60 days")
-3. **MiroFish builds a world** — extracts entities and relationships into a knowledge graph, generates AI agent personas with distinct personalities and opinions
-4. **Agents simulate social media** — dual-platform simulation (Twitter + Reddit) where agents post, reply, like, argue, and follow each other
-5. **Get a prediction report** — AI analyzes all simulation data and produces findings. Chat with the report agent or interview individual simulated agents.
+1. **Upload reality seeds** â€” PDFs, markdown, or text files (news articles, policy drafts, financial reports, anything)
+2. **Describe what to predict** â€” natural language prompt (e.g., "Predict public reaction to this policy over 60 days")
+3. **MiroFish builds a world** â€” extracts entities and relationships into a knowledge graph, generates AI agent personas with distinct personalities and opinions
+4. **Agents simulate social media** â€” dual-platform simulation (Twitter + Reddit) where agents post, reply, like, argue, and follow each other
+5. **Get a prediction report** â€” AI analyzes all simulation data and produces findings. Chat with the report agent or interview individual simulated agents.
 
 ## Changes from upstream
 
@@ -40,7 +46,7 @@ A swarm intelligence prediction engine. Upload documents describing any scenario
 
 ```bash
 cp .env.example .env
-# Edit .env — pick your LLM provider (see below)
+# Edit .env â€” pick your LLM provider (see below)
 npm run setup:all
 npm run dev
 ```
@@ -91,7 +97,7 @@ backend/
     services/
       graph_db.py          KuzuDB-backed knowledge graph
       entity_extractor.py  LLM-based entity/relationship extraction
-      graph_builder.py     Ontology → graph pipeline
+      graph_builder.py     Ontology â†’ graph pipeline
       simulation_runner.py OASIS multi-agent simulation (subprocess)
       report_agent.py      ReACT agent with tool-calling for reports
       kuzu_tools.py        Search, interview, and analysis tools
@@ -107,18 +113,18 @@ The backend is being refactored toward a pi-style shape: one workbench session c
 ## How the pipeline works
 
 ```
-Document upload → LLM ontology extraction → Knowledge graph (KuzuDB)
-    → Entity filtering → Agent persona generation (LLM)
-    → OASIS dual-platform simulation (Twitter + Reddit subprocess)
-    → Graph memory updates → Report generation (ReACT agent)
-    → Interactive chat with report agent or individual agents
+Document upload â†’ LLM ontology extraction â†’ Knowledge graph (KuzuDB)
+    â†’ Entity filtering â†’ Agent persona generation (LLM)
+    â†’ OASIS dual-platform simulation (Twitter + Reddit subprocess)
+    â†’ Graph memory updates â†’ Report generation (ReACT agent)
+    â†’ Interactive chat with report agent or individual agents
 ```
 
 ## Acknowledgments
 
-- [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj — original project
-- [OASIS](https://github.com/camel-ai/oasis) by CAMEL-AI — multi-agent social simulation framework
-- [KuzuDB](https://github.com/kuzudb/kuzu) — embedded graph database
+- [MiroFish](https://github.com/666ghj/MiroFish) by 666ghj â€” original project
+- [OASIS](https://github.com/camel-ai/oasis) by CAMEL-AI â€” multi-agent social simulation framework
+- [KuzuDB](https://github.com/kuzudb/kuzu) â€” embedded graph database
 
 ## License
 
@@ -130,45 +136,45 @@ AGPL-3.0
 
 ---
 
-# MiroFish (Português)
+# MiroFish (PortuguÃªs)
 
-Um motor de previsão baseado em inteligência de enxame. Envie documentos descrevendo qualquer cenário e o MiroFish simula milhares de agentes de IA reagindo em redes sociais para prever como os eventos vão se desenrolar.
+Um motor de previsÃ£o baseado em inteligÃªncia de enxame. Envie documentos descrevendo qualquer cenÃ¡rio e o MiroFish simula milhares de agentes de IA reagindo em redes sociais para prever como os eventos vÃ£o se desenrolar.
 
 **Demo:** [synth.scty.org](https://synth.scty.org)
 
-> Fork de [666ghj/MiroFish](https://github.com/666ghj/MiroFish) — totalmente traduzido para inglês, armazenamento local em grafo com KuzuDB, suporte a Claude/Codex CLI adicionado.
+> Fork de [666ghj/MiroFish](https://github.com/666ghj/MiroFish) â€” totalmente traduzido para inglÃªs, armazenamento local em grafo com KuzuDB, suporte a Claude/Codex CLI adicionado.
 
 ## O que faz
 
-1. **Envie sementes de realidade** — PDFs, markdown ou arquivos de texto (notícias, propostas de políticas, relatórios financeiros, qualquer coisa)
-2. **Descreva o que prever** — prompt em linguagem natural (ex.: "Preveja a reação pública a esta política em 60 dias")
-3. **MiroFish constrói um mundo** — extrai entidades e relacionamentos em um grafo de conhecimento, gera personas de agentes de IA com personalidades e opiniões distintas
-4. **Agentes simulam redes sociais** — simulação em duas plataformas (Twitter + Reddit) onde agentes postam, respondem, curtem, debatem e seguem uns aos outros
-5. **Obtenha um relatório de previsão** — a IA analisa todos os dados da simulação e produz conclusões. Converse com o agente de relatórios ou entreviste agentes simulados individualmente.
+1. **Envie sementes de realidade** â€” PDFs, markdown ou arquivos de texto (notÃ­cias, propostas de polÃ­ticas, relatÃ³rios financeiros, qualquer coisa)
+2. **Descreva o que prever** â€” prompt em linguagem natural (ex.: "Preveja a reaÃ§Ã£o pÃºblica a esta polÃ­tica em 60 dias")
+3. **MiroFish constrÃ³i um mundo** â€” extrai entidades e relacionamentos em um grafo de conhecimento, gera personas de agentes de IA com personalidades e opiniÃµes distintas
+4. **Agentes simulam redes sociais** â€” simulaÃ§Ã£o em duas plataformas (Twitter + Reddit) onde agentes postam, respondem, curtem, debatem e seguem uns aos outros
+5. **Obtenha um relatÃ³rio de previsÃ£o** â€” a IA analisa todos os dados da simulaÃ§Ã£o e produz conclusÃµes. Converse com o agente de relatÃ³rios ou entreviste agentes simulados individualmente.
 
-## Mudanças em relação ao upstream
+## MudanÃ§as em relaÃ§Ã£o ao upstream
 
-| Área | Upstream | Este fork |
+| Ãrea | Upstream | Este fork |
 |------|----------|-----------|
-| **Idioma** | Interface e prompts em chinês | Totalmente em inglês (60+ arquivos traduzidos) |
+| **Idioma** | Interface e prompts em chinÃªs | Totalmente em inglÃªs (60+ arquivos traduzidos) |
 | **Provedores LLM** | Apenas Alibaba Qwen | OpenAI, Anthropic, Claude CLI, Codex CLI |
-| **Banco de grafos** | Serviço de grafo hospedado | KuzuDB local (embutido, gratuito) |
-| **Extração de entidades** | Pipeline de extração gerenciada | Extração via LLM (usa seu próprio modelo) |
-| **Autenticação** | Requer chaves de API | Pode usar assinaturas do Claude Code ou Codex CLI (sem custo de API separado) |
+| **Banco de grafos** | ServiÃ§o de grafo hospedado | KuzuDB local (embutido, gratuito) |
+| **ExtraÃ§Ã£o de entidades** | Pipeline de extraÃ§Ã£o gerenciada | ExtraÃ§Ã£o via LLM (usa seu prÃ³prio modelo) |
+| **AutenticaÃ§Ã£o** | Requer chaves de API | Pode usar assinaturas do Claude Code ou Codex CLI (sem custo de API separado) |
 
-## Início rápido
+## InÃ­cio rÃ¡pido
 
-### Pré-requisitos
+### PrÃ©-requisitos
 
 - Node.js 18+
 - Python 3.11-3.12
 - [uv](https://docs.astral.sh/uv/) (gerenciador de pacotes Python)
 
-### Configuração
+### ConfiguraÃ§Ã£o
 
 ```bash
 cp .env.example .env
-# Edite .env — escolha seu provedor LLM (veja abaixo)
+# Edite .env â€” escolha seu provedor LLM (veja abaixo)
 npm run setup:all
 npm run dev
 ```
@@ -183,13 +189,13 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-O Docker compila o frontend Vue, serve-o a partir do app Flask e expõe o app combinado na porta `5001` dentro do container.
+O Docker compila o frontend Vue, serve-o a partir do app Flask e expÃµe o app combinado na porta `5001` dentro do container.
 
 ## Provedores LLM
 
 Defina `LLM_PROVIDER` no `.env`:
 
-| Provedor | Configuração | Custo |
+| Provedor | ConfiguraÃ§Ã£o | Custo |
 |----------|--------------|-------|
 | `claude-cli` | Apenas defina `LLM_PROVIDER=claude-cli` | Usa sua assinatura do Claude Code |
 | `codex-cli` | Apenas defina `LLM_PROVIDER=codex-cli` | Usa sua assinatura do Codex CLI |
@@ -209,49 +215,56 @@ LLM_MODEL_NAME=gpt-4o-mini
 ## Arquitetura
 
 ```
-frontend/          Vue 3 + Vite + D3.js (visualização de grafos)
+frontend/          Vue 3 + Vite + D3.js (visualizaÃ§Ã£o de grafos)
 backend/
   app/
-    api/           Endpoints REST Flask enxutos (grafo, simulação, relatório)
-    core/          Sessão workbench, registro de sessões, carregador de recursos, tarefas
-    resources/     Adaptadores para projetos, documentos, Kuzu, simulações, relatórios
-    tools/         Operações combináveis do workbench (ingestão, construção, preparação, execução, relatório)
+    api/           Endpoints REST Flask enxutos (grafo, simulaÃ§Ã£o, relatÃ³rio)
+    core/          SessÃ£o workbench, registro de sessÃµes, carregador de recursos, tarefas
+    resources/     Adaptadores para projetos, documentos, Kuzu, simulaÃ§Ãµes, relatÃ³rios
+    tools/         OperaÃ§Ãµes combinÃ¡veis do workbench (ingestÃ£o, construÃ§Ã£o, preparaÃ§Ã£o, execuÃ§Ã£o, relatÃ³rio)
     services/
       graph_db.py          Grafo de conhecimento com KuzuDB
-      entity_extractor.py  Extração de entidades/relacionamentos via LLM
-      graph_builder.py     Pipeline ontologia → grafo
-      simulation_runner.py Simulação multi-agente OASIS (subprocesso)
-      report_agent.py      Agente ReACT com chamada de ferramentas para relatórios
-      kuzu_tools.py        Ferramentas de busca, entrevista e análise
+      entity_extractor.py  ExtraÃ§Ã£o de entidades/relacionamentos via LLM
+      graph_builder.py     Pipeline ontologia â†’ grafo
+      simulation_runner.py SimulaÃ§Ã£o multi-agente OASIS (subprocesso)
+      report_agent.py      Agente ReACT com chamada de ferramentas para relatÃ³rios
+      kuzu_tools.py        Ferramentas de busca, entrevista e anÃ¡lise
     utils/
       llm_client.py        Cliente LLM multi-provedor (OpenAI/Anthropic/CLI)
   scripts/         Scripts do simulador OASIS (Twitter + Reddit)
 ```
 
-Os metadados da sessão workbench são persistidos em `backend/uploads/workbench_sessions/`, e o estado de tarefas de longa duração é persistido em `backend/uploads/tasks/`.
+Os metadados da sessÃ£o workbench sÃ£o persistidos em `backend/uploads/workbench_sessions/`, e o estado de tarefas de longa duraÃ§Ã£o Ã© persistido em `backend/uploads/tasks/`.
 
-O backend está sendo refatorado em formato pi: um núcleo de sessão workbench, adaptadores de recursos plugáveis, ferramentas combináveis e camadas de API enxutas.
+O backend estÃ¡ sendo refatorado em formato pi: um nÃºcleo de sessÃ£o workbench, adaptadores de recursos plugÃ¡veis, ferramentas combinÃ¡veis e camadas de API enxutas.
 
 ## Como o pipeline funciona
 
 ```
-Upload de documento → Extração de ontologia via LLM → Grafo de conhecimento (KuzuDB)
-    → Filtragem de entidades → Geração de personas de agentes (LLM)
-    → Simulação OASIS em duas plataformas (Twitter + Reddit, subprocesso)
-    → Atualizações de memória do grafo → Geração de relatório (agente ReACT)
-    → Chat interativo com o agente de relatórios ou agentes individuais
+Upload de documento â†’ ExtraÃ§Ã£o de ontologia via LLM â†’ Grafo de conhecimento (KuzuDB)
+    â†’ Filtragem de entidades â†’ GeraÃ§Ã£o de personas de agentes (LLM)
+    â†’ SimulaÃ§Ã£o OASIS em duas plataformas (Twitter + Reddit, subprocesso)
+    â†’ AtualizaÃ§Ãµes de memÃ³ria do grafo â†’ GeraÃ§Ã£o de relatÃ³rio (agente ReACT)
+    â†’ Chat interativo com o agente de relatÃ³rios ou agentes individuais
 ```
 
 ## Agradecimentos
 
-- [MiroFish](https://github.com/666ghj/MiroFish) por 666ghj — projeto original
-- [OASIS](https://github.com/camel-ai/oasis) por CAMEL-AI — framework de simulação social multi-agente
-- [KuzuDB](https://github.com/kuzudb/kuzu) — banco de dados de grafos embutido
+- [MiroFish](https://github.com/666ghj/MiroFish) por 666ghj â€” projeto original
+- [OASIS](https://github.com/camel-ai/oasis) por CAMEL-AI â€” framework de simulaÃ§Ã£o social multi-agente
+- [KuzuDB](https://github.com/kuzudb/kuzu) â€” banco de dados de grafos embutido
 
-## Licença
+## LicenÃ§a
 
 AGPL-3.0
 
 ---
 
 ![MiroFish Architecture](static/image/mirofish_architecture.png)
+
+---
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
